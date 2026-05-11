@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="41.499998pt" height="41.499998pt" viewBox="0 0 41.499998 41.499998">
+<g enable-background="new">
+<clipPath id="cp0">
+<path transform="matrix(.27777777,0,0,-.27777777,0,41.499998)" d="M 109.422 19.6289 L 47.2539 74.0234 L 109.422 128.418 L 109.422 19.6289 Z "/>
+</clipPath>
+<g clip-path="url(#cp0)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,41.499998)" d="M 47.2539 19.6289 L 109.4219 19.6289 L 109.4219 128.41791 L 47.2539 128.41791 Z "/>
+</g>
+<mask id="ma1">
+<use xlink:href="#im2" x="0" y="0" width="1" height="1"/>
+</mask>
+<symbol id="im2" viewBox="0 0 1 1">
+<image width="1" height="1" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAAAAAA6fptVAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAACklEQVR4nGP8DwABAwEBMfQ2/wAAAABJRU5ErkJggg=="/>
+</symbol>
+<rect x="0" y="0" width="1" height="1" transform="matrix(14.000001,0,0,-39,41.299997,41.477777)" mask="url(#ma1)"/>
+</g>
+</svg>
